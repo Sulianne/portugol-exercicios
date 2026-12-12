@@ -11,7 +11,7 @@ Exercícios de lógica de programação feitos em Portugol, desenvolvidos durant
 | [nota](./nota) | Descrição curta |
 | [dia-da-semana](./dia-da-semana) | Calcula o dia da semana com base num numero de 1 a 7|
 | [escreva-numeros](./escreva-numeros) | Descrição curta |
-| [media](./media) | Descrição curta |
+| [media](./media) | Calcula a media com base nas notas  |
 
 ## Como executar
 
