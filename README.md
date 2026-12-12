@@ -9,7 +9,7 @@ Exercícios de lógica de programação feitos em Portugol, desenvolvidos durant
 | [calculadora](./calculadora) | Realiza soma, subtração, multiplicação e divisão com dois números reais |
 | [maior-menor](./maior-menor) | Diz qual numero é maior e qual é o menor |
 | [nota](./nota) | Descrição curta |
-| [dia-da-semana](./dia-da-semana) | Descrição curta |
+| [dia-da-semana](./dia-da-semana) | Calcula o dia da semana com base num numero de 1 a 7|
 | [escreva-numeros](./escreva-numeros) | Descrição curta |
 | [media](./media) | Descrição curta |
 
