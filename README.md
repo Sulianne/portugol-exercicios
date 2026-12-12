@@ -7,7 +7,7 @@ Exercícios de lógica de programação feitos em Portugol, desenvolvidos durant
 | Pasta | O que faz |
 |-------|-----------|
 | [calculadora](./calculadora) | Realiza soma, subtração, multiplicação e divisão com dois números reais |
-| [maior-menor](./maior-menor) | Descrição curta |
+| [maior-menor](./maior-menor) | Diz qual numero é maior e qual é o menor |
 | [nota](./nota) | Descrição curta |
 | [dia-da-semana](./dia-da-semana) | Descrição curta |
 | [escreva-numeros](./escreva-numeros) | Descrição curta |
